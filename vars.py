@@ -3,8 +3,8 @@
 import os
 from pymongo import MongoClient
 
-API_ID    = os.environ.get("API_ID", "")
-API_HASH  = os.environ.get("API_HASH", "")
+API_ID    = os.environ.get("API_ID", "30524592")
+API_HASH  = os.environ.get("API_HASH", "c7b26ff30244c414ed6426a3c533b995")
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "") 
 
 #WEBHOOK = True  # Don't change this
@@ -56,5 +56,6 @@ def get_all_user_ids():
         
 # Example usage
 if __name__ == "__main__":
-    save_user_id(123456789)
+    save_user_id(7446737773)
     print(get_all_user_ids())
+
